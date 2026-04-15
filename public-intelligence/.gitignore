@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/intelligence.db
+data/vector_store/
+*.egg-info/
+.DS_Store
